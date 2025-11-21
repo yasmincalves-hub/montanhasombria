@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="cinzel', serif;">    
+    <title>Montanha Sombria</title>
+</head>
+<body>
+
+    <main>
+
+        <!-- 0 - início -->
+        <div class="passo ativo" id="passo-0">
+            <img src="montanha.jpg" alt="">
+            <p>Você ouviu rumores sobre um tesouro lendário guardado nas profundezas da Montanha Sombria onde mora um dragão que protege o ouro. Você decide ir e encontra dois caminhos visíveis. Qual entrará?</p>
+            <button class="btn-proximo" data-proximo="1">Porta principal (com ruínas antigas)</button>
+            <button class="btn-proximo" data-proximo="6">Túnel lateral (escondido entre as rochas)</button>
+        </div>
+
+        <!-- 1 - Guardião -->
+        <div class="passo" id="passo-1">
+            <img src="guardião.jpg" alt="">
+            <p>Logo, se depara com o Guardião de Pedra. Se lutar e vencer, o guardião se desfaz em poeira e você recebe a chave de cristal, se perder, é lançado para fora da caverna. Se conversar e responder corretamente, abre-se um atalho secreto, se errar, cairá em uma sala de armadilhas</p>
+            <button class="btn-proximo" data-proximo="2">Lutar</button>
+            <button class="btn-proximo" data-proximo="3">Conversar</button>
+        </div>
+
+        <!-- 2 - vitória da luta → seguir para o salão dourado -->
+        <div class="passo" id="passo-2">
+            <img src="chave.jpg" alt="">
+            <p>Você ganhou e recebe uma chave</p>
+            <button class="btn-proximo" data-proximo="3">Seguir em frente</button>
+        </div>
+
+        <!-- 3 - Salão dourado -->
+        <div class="passo" id="passo-3">
+            <img src="salão.jpg" alt="">
+            <p>Então, encontra o Salão Dourado, onde dorme o dragão Lorax sobre um tesouro com ouro. Você precisa fazer algo. O que fará?</p>
+            <button class="btn-proximo" data-proximo="5">Roubar discretamente seu tesouro</button>
+            <button class="btn-proximo" data-proximo="4">Atacar o dragão</button>
+            <!-- Novo botão opcional -->
+            <button class="btn-proximo" data-proximo="9">Investigar o salão primeiro</button>
+        </div>
+
+        <!-- 4 - final atacar -->
+        <div class="passo" id="passo-4">
+            <img src="desmoronando.jpg" alt="">
+            <p>Você ganhou a disputa, mas a caverna está desmoronando e então, foge sem nada</p>
+        </div>
+
+        <!-- 5 - final roubar -->
+        <div class="passo" id="passo-5">
+             <img src="tesouro.jpg" alt="">
+            <p>Você rouba a chave e abre um baú cheio de moedas, mas o dragão te aprisiona para sempre na caverna</p>
+        </div>
+
+        <!-- 6 - túnel -->
+        <div class="passo" id="passo-6">
+            <img src="túnel.jpg" alt="">
+            <p>O túnel é úmido e escuro. É uma armadilha. Se tiver uma corda  de escalada, poderá subir, senão, cairá em um poço cheio de cobras</p>
+            <button class="btn-proximo" data-proximo="7">Tentar subir e fugir</button>
+            <button class="btn-proximo" data-proximo="7">Seguir pelo buraco e continuar o trajeto</button>
+        </div>
+
+        <!-- 7 - Câmara das sombras -->
+        <div class="passo" id="passo-7">
+             <img src="portas.avif" alt="">
+            <p>Ambos os caminhos levam a Câmara das Sombras. Nela, há 2 portas com as seguintes inscrições: A coragem ilumina o fogo; A sabedoria flui como água. Qual seguirá?</p>
+            <button class="btn-proximo" data-proximo="3">Porta do Fogo</button>
+            <button class="btn-proximo" data-proximo="8">Porta da Água</button>
+        </div>
+
+        <!-- 8 - final sem saída -->
+        <div class="passo" id="passo-8">
+            <img src="tubarões.jpg" alt="">
+            <p>Você encontra uma sala com mar profundo cheio de tubarões onde não há saída</p>
+            <button class="btn-proximo" data-proximo="0">Desistir</button>
+        </div>
+
+
+        <!-- 9 - Investigar o salão -->
+        <div class="passo" id="passo-9">
+            <p>Você decide observar o Salão Dourado em silêncio. As paredes refletem a luz do ouro e, entre as sombras, você percebe uma porta semioculta atrás de uma pilha de moedas.</p>
+            <button class="btn-proximo" data-proximo="10">Entrar pela porta secreta</button>
+            <button class="btn-proximo" data-proximo="3">Voltar para perto do dragão</button>
+        </div>
+
+        <!-- 10 - Sala da névoa -->
+        <div class="passo" id="passo-10">
+          <img src="LIVRO E VELA.jpg" alt="">
+            <p>Você entra em uma sala tomada por uma névoa branca. Vozes sussurram seu nome, e então, uma vela se acende e perto dela há um livro.</p>
+            <button class="btn-proximo" data-proximo="11">Abrir o livro</button>
+            <button class="btn-proximo" data-proximo="12">Ignorar o livro e explorar a sala</button>
+        </div>
+
+       <div class="passo" id="passo-11">
+    <p>Ao abrir o livro, uma energia fria percorre seu corpo. O texto desaparece das páginas e você sente sua mente ficar pesada. Uma escolha deve ser feita.</p>
+    <button class="btn-proximo" data-proximo="3">Resistir e fechar o livro</button>
+    <button class="btn-proximo" data-proximo="8">Deixar o livro consumir sua energia</button>
+</div>
+
+
+        <!-- 12 - Explorando a sala -->
+        <div class="passo" id="passo-12">
+                <img src="diamante.jpg" alt="">
+            <p>Você ignora o livro e examina as paredes. Encontra um diamante escondido numa rachadura.</p>
+            <button class="btn-proximo" data-proximo="13">Tocar o cristal</button>
+            <button class="btn-proximo" data-proximo="3">Voltar ao Salão Dourado</button>
+        </div>
+
+        <!-- 13 - Cristal Enigmático -->
+        <div class="passo" id="passo-13">
+             <img src="cristal.jpg" alt="">
+            <p>Ao tocar o cristal, ele brilha com força e projeta um caminho ilusório iluminado à sua frente. O ar fica mais leve, mas você não sabe se deve confiar.</p>
+            <button class="btn-proximo" data-proximo="14">Seguir pelo caminho iluminado</button>
+            <button class="btn-proximo" data-proximo="7">Ignorar e voltar para a Câmara das Sombras</button>
+        </div>
+
+        <!-- 14 - Corredor das Ilusões -->
+        <div class="passo" id="passo-14">
+                <img src="caminho.jpg" alt="">
+            <p>O corredor parece infinito e há muitos espelhos que se quebram ao se aproximar, então você foge e encontra uma porta ao final. </p>
+            <button class="btn-proximo" data-proximo="15">Abrir a porta</button>
+            <button class="btn-proximo" data-proximo="8">Permanecer no corredor</button>
+        </div>
+
+        <!-- 15 - O Julgamento da Luz -->
+        <div class="passo" id="passo-15">
+                <img src="bala.jpg" alt="">
+            <p>Ao abri-la, o dragão aparece mas você consegue domá-lo, graças ao diamante. Você precisa decidir se o usará para fugir da caverna, sem levar nada, ou se tornar o novo guardião da caverna (sem a possibilidade de sair) e ser o portador de todas as riquezas.</p>
+            <button class="btn-proximo" data-proximo="4">Ser o portador da caverna</button>
+            <button class="btn-proximo" data-proximo="5">Fugir com o dragão</button>
+        </div>
+
+
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
